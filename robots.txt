@@ -1,0 +1,17 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://www.raphvellehotel.com/sitemap.xml
+
+# Crawl-delay
+Crawl-delay: 10
+
+# Block access to admin areas (if any)
+Disallow: /admin/
+Disallow: /private/
+
+# Allow all images
+User-agent: Googlebot-Image
+Allow: /images/
+Allow: /videos/
